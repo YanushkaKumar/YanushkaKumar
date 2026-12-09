@@ -1,9 +1,9 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Yanushka%20Kumar&fontSize=56&fontColor=ffffff" alt="Yanushka Kumar" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&color=gradient&customColorList=6,11,20&height=230&section=header&text=Yanushka%20Kumar&fontSize=58&fontColor=ffffff&animation=twinkling&desc=Cloud%20%26%20DevOps%20Engineer&descSize=22&descAlignY=72" alt="Yanushka Kumar" width="100%"/>
 
 <a href="https://github.com/YanushkaKumar">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=900&height=45&lines=Cloud+%26+DevOps+Engineer+%7C+Full-Stack+Developer;DevOps+Engineer+at+Harriet+%7C+Colombo%2C+Sri+Lanka;Cloud-native+%C2%B7+CI%2FCD+%C2%B7+Observability;Automating+today+for+a+more+reliable+tomorrow" alt="Typing intro"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=900&height=45&lines=DevOps+Engineer+at+Harriet+%7C+Colombo%2C+Sri+Lanka;Cloud-native+%C2%B7+CI%2FCD+%C2%B7+Observability;Full-Stack+Developer+%7C+ML+Integration;Automating+today+for+a+more+reliable+tomorrow" alt="Typing intro"/>
 </a>
 
 <br/><br/>
@@ -20,33 +20,48 @@
 
 ## 👨‍💻 About Me
 
+<table>
+<tr>
+<td width="55%" valign="top">
+
 ```ts
 const yanushka = {
-  role:       "DevOps Engineer @ Harriet",
-  location:   "Colombo, Sri Lanka 🇱🇰",
-  education:  "BICT (Hons), Software Engineering",
-  focus:      ["Cloud-native architecture", "CI/CD automation", "Observability"],
-  stack:      ["AWS", "GCP", "Azure", "Terraform", "Docker", "Kubernetes"],
-  currently:  "Going deeper on Kubernetes, DevSecOps and multi-cloud",
-  funFact:    "If I do something twice, I automate it.",
-  openTo:     ["Collaborations", "Open-source", "Cloud & DevOps conversations"],
+  role:      "DevOps Engineer @ Harriet",
+  location:  "Colombo, Sri Lanka 🇱🇰",
+  education: "BICT (Hons), Software Eng.",
+  focus:     ["Cloud-native", "CI/CD", "Observability"],
+  currently: "Kubernetes · DevSecOps · Multi-cloud",
+  funFact:   "If I do it twice, I automate it.",
 };
 ```
 
-I build and run production systems end to end: from the code, to the pipeline, to the dashboards that tell me when something is wrong. I care about **reliability, repeatability and developer experience**, and I like infrastructure that is boring in the best way.
+</td>
+<td width="45%" valign="top">
+
+I build and run production systems end to end: from the code, to the pipeline, to the dashboards that tell me when something is wrong.
+
+I care about **reliability, repeatability and developer experience**, and I like infrastructure that is boring in the best way.
+
+</td>
+</tr>
+</table>
 
 ---
 
 ## 🚀 What I Do
 
-| | Area | What it looks like in practice |
-|---|---|---|
-| ☁️ | **Cloud Infrastructure** | Designing and deploying scalable systems on AWS and GCP, with Azure exposure |
-| ⚙️ | **DevOps Automation** | CI/CD with Jenkins and GitHub Actions; containerized, repeatable deployments |
-| 🏗️ | **Infrastructure as Code** | Versioned, reviewable infrastructure with Terraform |
-| 📈 | **Observability** | Metrics, dashboards and real-time alerting with Prometheus and Grafana |
-| 🌐 | **Full-Stack Development** | React, Node.js and React Native apps, REST APIs, end to end |
-| 🤖 | **ML Integration** | Shipping ML-powered features into real applications |
+<table>
+<tr>
+<td align="center" width="33%">☁️<br/><b>Cloud Infrastructure</b><br/><sub>Scalable systems on AWS and GCP, with Azure exposure</sub></td>
+<td align="center" width="33%">⚙️<br/><b>DevOps Automation</b><br/><sub>CI/CD with Jenkins and GitHub Actions, containerized deployments</sub></td>
+<td align="center" width="33%">🏗️<br/><b>Infrastructure as Code</b><br/><sub>Versioned, reviewable infrastructure with Terraform</sub></td>
+</tr>
+<tr>
+<td align="center">📈<br/><b>Observability</b><br/><sub>Prometheus and Grafana dashboards with real-time alerting</sub></td>
+<td align="center">🌐<br/><b>Full-Stack Development</b><br/><sub>React, Node.js and React Native apps with REST APIs</sub></td>
+<td align="center">🤖<br/><b>ML Integration</b><br/><sub>ML-powered features inside real applications</sub></td>
+</tr>
+</table>
 
 ---
 
@@ -103,25 +118,51 @@ flowchart LR
 
 ---
 
+## 🔨 Currently Building
+
+> **[construction-tracker](https://github.com/YanushkaKumar/construction-tracker)**: a construction tracking application I'm working on and committing to regularly.
+
+---
+
 ## 📌 Featured Projects
 
-| Project | What it is | Main language |
+| Project | What it is | Language |
 |---|---|---|
 | [**AI-Based-Intrusion-Detection-System**](https://github.com/YanushkaKumar/AI-Based-Intrusion-Detection-System) | AI-based intrusion detection system | ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white) |
 | [**Spam_Guard**](https://github.com/YanushkaKumar/Spam_Guard) | Spam detection app | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) |
 | [**Autism_spectrum_disorder_checking_App-**](https://github.com/YanushkaKumar/Autism_spectrum_disorder_checking_App-) | Autism Spectrum Disorder checking app | ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white) |
-| [**YanushkaKumar-Ecommerce_WebApp_Using_MERN**](https://github.com/YanushkaKumar/YanushkaKumar-Ecommerce_WebApp_Using_MERN) | E-commerce web app built on the MERN stack | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) |
+| [**YanushkaKumar-Ecommerce_WebApp_Using_MERN**](https://github.com/YanushkaKumar/YanushkaKumar-Ecommerce_WebApp_Using_MERN) | E-commerce web app on the MERN stack | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) |
 | [**Parliment_Election_Androide_App-Web_App**](https://github.com/YanushkaKumar/Parliment_Election_Androide_App-Web_App) | Parliament election Android app and web app | ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) |
 | [**research_web_page**](https://github.com/YanushkaKumar/research_web_page) | Research web page | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) |
-| [**construction-tracker**](https://github.com/YanushkaKumar/construction-tracker) | Construction tracking project (active) | |
 
 ---
 
-## 📊 GitHub Activity
+## 📊 GitHub Stats
 
 <div align="center">
 
 <img src="https://streak-stats.demolab.com?user=YanushkaKumar&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+
+<!-- The cards below are generated by .github/workflows/profile-assets.yml -->
+<img height="190" src="https://raw.githubusercontent.com/YanushkaKumar/YanushkaKumar/main/profile-summary-card-output/tokyonight/3-stats.svg" alt="Stats"/>
+<img height="190" src="https://raw.githubusercontent.com/YanushkaKumar/YanushkaKumar/main/profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Most used languages"/>
+
+<img height="190" src="https://raw.githubusercontent.com/YanushkaKumar/YanushkaKumar/main/profile-summary-card-output/tokyonight/1-repos-per-language.svg" alt="Repos per language"/>
+<img height="190" src="https://raw.githubusercontent.com/YanushkaKumar/YanushkaKumar/main/profile-summary-card-output/tokyonight/4-productive-time.svg" alt="Productive time"/>
+
+</div>
+
+---
+
+## 🐍 Contribution Snake
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YanushkaKumar/YanushkaKumar/output/github-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/YanushkaKumar/YanushkaKumar/output/github-snake.svg"/>
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/YanushkaKumar/YanushkaKumar/output/github-snake.svg"/>
+</picture>
 
 </div>
 
